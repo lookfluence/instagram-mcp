@@ -128,6 +128,7 @@ Tools marked (free) work without connecting.
 | `get_campaign` | One campaign with its creators, their stages, messages and posts. |
 | `create_campaign` | Start a campaign for a brand, with a name and a brief. Before your first top-up an account runs one campaign of up to 20 creators; after it, up to five of 500 each. |
 | `add_to_campaign` | Add creators by username, or from one of your lists. |
+| `check_fit` | Check how well creators in a campaign suit its brief: a short verdict and reason per creator. 5 credits per creator checked, asks for a confirmation code first. |
 | `update_creators` | Move creators between stages and edit their details. Moving a creator to Agreed or Product sent asks for a confirmation code before any credits are taken. |
 | `save_messages` | Save the message you wrote for each creator, a direct message or an email, with the campaign. Nothing is sent. |
 | `review_matches` | Confirm or reject posts that may belong to the campaign. Confirming one for a creator who has not been charged yet asks for a confirmation code first. Rejecting needs no code. |
