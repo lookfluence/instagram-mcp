@@ -133,7 +133,7 @@ Tools marked (free) work without connecting.
 | `save_messages` | Save the message you wrote for each creator, a direct message or an email, with the campaign. Nothing is sent. |
 | `review_matches` | Confirm or reject posts that may belong to the campaign. Confirming one for a creator who has not been charged yet asks for a confirmation code first. Rejecting needs no code. |
 | `campaign_report` | Totals, a line for each creator and a link to send to your client. |
-| `get_thread` | The email thread with one creator: their address, your connected mailbox and the recent emails. |
+| `get_thread` | The email thread with one creator: their address (masked until the creator replies or you open it on the site), your connected mailbox and the recent emails. |
 | `send_emails` | Send the campaign's saved email drafts from your connected mailbox. Asks for a confirmation code first. |
 | `send_reply` | Send one reply in an existing email thread from your connected mailbox. Asks for a confirmation code first. |
 | `get_account` | Your credits and the current prices. |
