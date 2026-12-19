@@ -16,7 +16,7 @@ Paste this into your assistant's settings. It is a remote MCP server over HTTP. 
 
 - "Do an Instagram audit of @natgeo and tell me what to fix first." The reply is a report on the account, with weak spots ranked by what to change first.
 - "Compare @nike and @adidas. Who has the more active audience?" The reply puts the two accounts side by side with a plain verdict.
-- "Find creators like @minimalist_baker with 10k to 100k followers." The reply lists similar accounts with followers, engagement and a link to each report.
+- "Find creators like @ayshascloset with 10k to 100k followers." The reply lists similar accounts with followers, engagement and a link to each report.
 - "Make hashtags for a vegan bakery in Berlin." A set of hashtags on that topic comes back, ready to paste into a caption.
 - "I sell running shoes. Research creators who might work with a brand like mine and save them to a list." A shortlist comes back with a line on why each one fits, saved to a list you can reopen.
 
